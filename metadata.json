@@ -1,0 +1,7 @@
+{
+  "name": "ArborLens - Tree Identifier",
+  "description": "An expert botanical assistant that identifies trees from images and provides detailed ecological, practical, and cultural information.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
